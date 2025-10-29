@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profile Card</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background: linear-gradient(135deg, #74b9ff, #a29bfe);
+    }
+
+    .profile-card {
+      background: #fff;
+      width: 320px;
+      border-radius: 15px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+      overflow: hidden;
+      text-align: center;
+      transition: transform 0.3s ease;
+    }
+
+    .profile-card:hover {
+      transform: translateY(-10px);
+    }
+
+    .profile-header {
+      background: #0984e3;
+      height: 100px;
+    }
+
+    .profile-img {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      border: 5px solid #fff;
+      margin-top: -60px;
+      object-fit: cover;
+    }
+
+    .profile-card h2 {
+      margin-top: 10px;
+      font-size: 22px;
+      color: #2d3436;
+    }
+
+    .profile-card p {
+      color: #636e72;
+      font-size: 14px;
+    }
+
+    .social-links {
+      margin: 20px 0;
+    }
+
+    .social-links a {
+      color: #0984e3;
+      margin: 0 10px;
+      font-size: 20px;
+      text-decoration: none;
+      transition: color 0.3s;
+    }
+
+    .social-links a:hover {
+      color: #6c5ce7;
+    }
+
+    .btn {
+      display: inline-block;
+      background: #0984e3;
+      color: #fff;
+      padding: 10px 25px;
+      border-radius: 25px;
+      text-decoration: none;
+      transition: background 0.3s;
+      margin-bottom: 20px;
+    }
+
+    .btn:hover {
+      background: #6c5ce7;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="profile-card">
+    <div class="profile-header"></div>
+    <img src="https://static.wikia.nocookie.net/tmnt-x-pokemon/images/a/ae/Mudkip.png/revision/latest/scale-to-width-down/528?cb=20180107015224" alt="Foto Profil" class="profile-img">
+    <h2>pahrul</h2>
+    <p>Web Developer | UI/UX Designer</p>
+    <div class="social-links">
+      <a href="#"><i class="fab fa-facebook"></i>🌐</a>
+      <a href="#"><i class="fab fa-twitter"></i>🐦</a>
+      <a href="#"><i class="fab fa-instagram"></i>📸</a>
+    </div>
+    <a href="#" class="btn">Hubungi Saya</a>
+  </div>
+
+</body>
+</html>
